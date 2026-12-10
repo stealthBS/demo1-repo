@@ -33,8 +33,7 @@ For any pending works follow : **Habitka** & Google's **Keep note**. These are 2
   - [ ] [LearnVern](https://www.learnvern.com),
   - [ ] [RecordValue](https://docs.google.com/spreadsheets/d/104EU8z3BbO_3hvXbVLqymXZfLW1efyDxuc-3s9glRu8),
   - [ ] ChatGPT,
-  - [ ] [Lichess](https://lichess.org/),
-  - [ ] [Chess.com](https://www.chess.com/),
+  - [ ] [Lichess](https://lichess.org/)/[Chess.com](https://www.chess.com/),
   - [ ] Stopwatch, productivity loop music, productivity app, etc.  
 - [ ] [At PG] At Early Morning : prepare for your Afternoon food storing plan. & .Wash remainings . . . .
 - [ ] stuart little movie download
