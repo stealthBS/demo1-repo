@@ -24,7 +24,7 @@ For any pending works follow : **Habitka** & Google's **Keep note**. These are 2
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 - [ ] Track Lost Phone [CEIR](https://www.ceir.gov.in/Request/CeirRequestStatus.jsp) with 202510020631068884 .
 - [ ] tabs to work :
-  - [ ] Put ON 'Productivity loop music', Productivity app (like Forest or Regain), Stopwatch, etc.
+  - [ ] Put **ON** 'Productivity loop music', Productivity app (like Forest or Regain), Stopwatch, etc.
   - [ ] [Keep note](https://keep.google.com),
   - [ ] [Habitica](https://habitica.com/login),
   - [ ] GitHub,
