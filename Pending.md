@@ -34,8 +34,8 @@ For any pending works follow : **Habitka** & Google's **Keep note**. These are 2
   - [ ] [LearnVern](https://www.learnvern.com),
   - [ ] [RecordValue](https://docs.google.com/spreadsheets/d/104EU8z3BbO_3hvXbVLqymXZfLW1efyDxuc-3s9glRu8),
   - [ ] [ChatGPT](https://chatgpt.com/),
-  - [ ] [Lichess](https://lichess.org/)/[WorldChess](https://worldchess.com/)/[Chess.com](https://www.chess.com/),
-  - [ ] [MonkeyType](https://monkeytype.com/)/[TypeRacer](https://play.typeracer.com/).
+  - [ ] [Lichess](https://lichess.org/), [WorldChess](https://worldchess.com/), [Chess.com](https://www.chess.com/),
+  - [ ] [MonkeyType](https://monkeytype.com/), [TypeRacer](https://play.typeracer.com/).
   - [ ] Easily sharable online *link Notes* : [Shrib](https://shrib.com/#Thalia6qdAO6O), [ShareText](https://sharetext.io/), [ProtectedText](https://www.protectedtext.com/setbit).  
 - [ ] [At PG] At Early Morning : prepare for your Afternoon food storing plan. & .Wash remainings . . . .
 - [ ] stuart little movie download
