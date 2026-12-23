@@ -28,6 +28,7 @@ For any pending works follow : **Habitka** & Google's **Keep note**. These are 2
   - [ ] Petometer Steps tracker
   - [ ] [Keep note](https://keep.google.com) - To Do your pending tasks | To track/monitor the pending tasks,
   - [ ] [Habitica](https://habitica.com/login),
+  - [ ] [Notion](https://www.notion.com/),
   - [ ] GitHub,
   - [ ] [Gmail](https://mail.google.com),
   - [ ] [PSA](https://learning.pankajsiracademy.com/learn/Angular-with-typescript),
