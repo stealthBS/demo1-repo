@@ -39,7 +39,7 @@ For any pending works follow : **Habitka** & Google's **Keep note**. These are 2
   - [ ] [Lichess](https://lichess.org/), [WorldChess](https://worldchess.com/), [Chess.com](https://www.chess.com/),
   - [ ] [MonkeyType](https://monkeytype.com/), [TypeRacer](https://play.typeracer.com/).
   - [ ] Easily sharable online *link Notes* : [Shrib](https://shrib.com/#Thalia6qdAO6O), [ShareText](https://sharetext.io/), [ProtectedText](https://www.protectedtext.com/setbit).
-  - [ ] Mind & Internal cleaning & Spiritual leaning knowledge : [Swami Mukundananda H](https://www.youtube.com/@SwamiMukundanandaHindi/videos), [Swami Mukundananda E](https://youtu.be/ahdFR6Me4ts).  
+  - [ ] Mind & Inner/Internal purification & Spiritual leaning knowledge & way out from material world : [Swami Mukundananda H](https://www.youtube.com/@SwamiMukundanandaHindi/videos), [Swami Mukundananda E](https://youtu.be/ahdFR6Me4ts). A clean body makes us physically/Externally/Materially presentable, but a clean mind makes us inwardly beautiful.  
 - [ ] [At PG] At Early Morning : prepare for your Afternoon food storing plan. & .Wash remainings . . . .
 - [ ] stuart little movie download
 - [ ] [Health CheckUp Youtube Video](https://youtu.be/A-0kDkfymOM), Another import [video](https://youtu.be/4nmV_IOwxcU)  
