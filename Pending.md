@@ -37,7 +37,7 @@ For any pending works follow : **Habitka** & Google's **Keep note**. These are 2
   - [ ] [RecordValue](https://docs.google.com/spreadsheets/d/104EU8z3BbO_3hvXbVLqymXZfLW1efyDxuc-3s9glRu8),
   - [ ] [ChatGPT](https://chatgpt.com/),
   - [ ] [Lichess](https://lichess.org/), [WorldChess](https://worldchess.com/), [Chess.com](https://www.chess.com/),
-  - [ ] [MonkeyType](https://monkeytype.com/), [TypeRacer](https://play.typeracer.com/).
+  - [ ] [MonkeyType](https://monkeytype.com/), [TypeRacer](https://play.typeracer.com/?universe=code).
   - [ ] Easily sharable online *link Notes* : [Shrib](https://shrib.com/#Thalia6qdAO6O), [ShareText](https://sharetext.io/), [ProtectedText](https://www.protectedtext.com/setbit).
   - [ ] Mind & Inner/Internal purification & Spiritual leaning knowledge & way out from material world : [Swami Mukundananda H](https://www.youtube.com/@SwamiMukundanandaHindi/videos), [Swami Mukundananda E](https://youtu.be/ahdFR6Me4ts). A clean body makes us physically/Externally/Materially presentable, but a clean mind makes us inwardly beautiful.  
 - [ ] [At PG] At Early Morning : prepare for your Afternoon food storing plan. & .Wash remainings . . . .
